@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.blend[0-9]*
+*.log
+__pycache__/
+.review/

@@ -1,0 +1,25 @@
+{
+  "name": "windward-plain",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "capture": "node tools/capture.mjs",
+    "verify": "node tools/verify.mjs",
+    "journey": "node tools/journey.mjs",
+    "film": "node tools/film.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "playwright-core": "1.66.0",
+    "sharp": "0.34.5",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  }
+}

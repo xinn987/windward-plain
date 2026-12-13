@@ -1,0 +1,107 @@
+{
+  "browser": "159.0.8154.58",
+  "os": "Windows_NT 10.0.26300",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600KF",
+  "mode": "Headless Chrome / ANGLE D3D11 / deviceScaleFactor 1",
+  "views": [
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti (0x00002782) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "drawCalls": 59,
+      "triangles": 1799012,
+      "timing": {
+        "seconds": 15.019,
+        "frames": 2402,
+        "averageFPS": 159.93,
+        "medianMs": 6.3,
+        "p95Ms": 6.3,
+        "p99Ms": 6.4,
+        "above25ms": 0
+      },
+      "checks": {
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "antialias": true,
+        "glError": 0,
+        "assets": [
+          "gate.glb",
+          "stones.glb",
+          "traveler.glb"
+        ]
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti (0x00002782) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "drawCalls": 59,
+      "triangles": 1799008,
+      "timing": {
+        "seconds": 8.514,
+        "frames": 1362,
+        "averageFPS": 159.96,
+        "medianMs": 6.2,
+        "p95Ms": 6.3,
+        "p99Ms": 6.4,
+        "above25ms": 0
+      },
+      "checks": {
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "antialias": true,
+        "glError": 0,
+        "assets": [
+          "gate.glb",
+          "stones.glb",
+          "traveler.glb"
+        ]
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "shots": [
+    {
+      "name": "sunlit-grass",
+      "width": 1920,
+      "height": 1080,
+      "sceneTime": 1.885,
+      "camera": [
+        0,
+        1.75,
+        -0.82
+      ],
+      "capLuma": 241.1
+    },
+    {
+      "name": "passing-cloud",
+      "width": 1920,
+      "height": 1080,
+      "sceneTime": 22.122,
+      "camera": [
+        0,
+        1.75,
+        -0.82
+      ],
+      "capLuma": 169
+    },
+    {
+      "name": "returning-light",
+      "width": 1920,
+      "height": 1080,
+      "sceneTime": 39.641,
+      "camera": [
+        0,
+        1.75,
+        -0.82
+      ],
+      "capLuma": 241.1
+    }
+  ],
+  "observationSeconds": 40.04
+}
